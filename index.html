@@ -526,14 +526,42 @@ const CAT_THEME={
  '獎金':   {icon:'🎁',bg:'light-dark(#FEF7E0,#382F16)',fg:'light-dark(#9C6B00,#F0CC75)',bd:'light-dark(#F7E09C,#5B4C22)'},
  '刷卡回饋':{icon:'💳',bg:'light-dark(#E8F4FD,#182C3C)',fg:'light-dark(#1B6CA8,#8BC5F0)',bd:'light-dark(#BCE0FD,#284A64)'},
  '利息收入':{icon:'🌱',bg:'light-dark(#E8F6EF,#183126)',fg:'light-dark(#247A57,#86D6B3)',bd:'light-dark(#BFE8D4,#274F3E)'},
+ '投資收益':{icon:'📈',bg:'light-dark(#E6F5F0,#17322A)',fg:'light-dark(#1F7A5E,#82D6BC)',bd:'light-dark(#BCE6D8,#255043)'},
  '其他支出':{icon:'•', bg:'light-dark(#F1F3F2,#252B28)',fg:'light-dark(#5C6861,#B4C0B9)',bd:'light-dark(#DCE2DF,#3A433E)'},
  '其他收入':{icon:'✦', bg:'light-dark(#EBF5F0,#1A3027)',fg:'light-dark(#28785A,#8CD2B5)',bd:'light-dark(#C5E2D4,#2B4D3E)'}
 };
+const SUB_KEYWORDS=[
+ {keys:['早餐','午餐','晚餐','吃飯','聚餐','請客','外送','便當','麵','壽司','火鍋'],icon:'🍜',bg:'light-dark(#FFF1E6,#3B2618)',fg:'light-dark(#B8541A,#F8B282)',bd:'light-dark(#F7D4B8,#5E3B22)'},
+ {keys:['下午茶','咖啡','甜點','蛋糕'],icon:'☕',bg:'light-dark(#FDF2E9,#39271A)',fg:'light-dark(#8E4A1E,#E9B28A)',bd:'light-dark(#F3D5BE,#593C28)'},
+ {keys:['飲料','手搖','茶','珍奶'],icon:'🧋',bg:'light-dark(#F9EEF8,#362034)',fg:'light-dark(#8D3B82,#E6A1DC)',bd:'light-dark(#EFCDE9,#563452)'},
+ {keys:['全聯','好市多','市場','超市','買菜'],icon:'🛒',bg:'light-dark(#EAF5EE,#1A3124)',fg:'light-dark(#1F6E4A,#8AD4AF)',bd:'light-dark(#C5E4D2,#284E38)'},
+ {keys:['etag','油錢','加油','停車','大眾運輸','捷運','高鐵','台鐵','公車','計程車','uber','保養','維修'],icon:'🛣',bg:'light-dark(#E8F1FC,#192A3E)',fg:'light-dark(#235B9E,#90BEF4)',bd:'light-dark(#C5DDF8,#2B4666)'},
+ {keys:['網購','蝦皮','momo','衣物','鞋','包','3c','家電','禮物'],icon:'📦',bg:'light-dark(#F7EAFB,#311D38)',fg:'light-dark(#7D3396,#DAA3EC)',bd:'light-dark(#E6C8F2,#4E2D5A)'},
+ {keys:['房貸','房租','管理費'],icon:'🏦',bg:'light-dark(#E9F2EE,#193027)',fg:'light-dark(#1E6349,#87CFB2)',bd:'light-dark(#C2DFD3,#274C3D)'},
+ {keys:['水電','瓦斯','電費','水費','網路','電話','寬頻'],icon:'💡',bg:'light-dark(#FEF8E6,#382F16)',fg:'light-dark(#9A6D0E,#F0CE78)',bd:'light-dark(#F6E1A8,#5A4C22)'},
+ {keys:['電影','展演','演唱會','票'],icon:'🎬',bg:'light-dark(#FFF0F5,#3B1D29)',fg:'light-dark(#A8325D,#F29BB8)',bd:'light-dark(#F5C6D7,#5E2D40)'},
+ {keys:['旅遊','住宿','飯店','機票','露營'],icon:'✈',bg:'light-dark(#E8F6FA,#172F38)',fg:'light-dark(#1C6D85,#86CEE3)',bd:'light-dark(#BDE5F0,#254B59)'},
+ {keys:['運動','健身','重訓','游泳','課程','跑班'],icon:'🏃',bg:'light-dark(#E9F7EE,#193224)',fg:'light-dark(#1F7347,#8AD8AE)',bd:'light-dark(#C2E8D1,#27503A)'},
+ {keys:['看診','醫生','藥','保健','維他命','牙醫'],icon:'💊',bg:'light-dark(#E7F6F5,#183130)',fg:'light-dark(#1A6F6B,#84D4CF)',bd:'light-dark(#BEE4E1,#254D4B)'},
+ {keys:['飼料','罐頭','貓','狗','寵物美容'],icon:'🐶',bg:'light-dark(#FEF6E4,#382D16)',fg:'light-dark(#9A6712,#ECC779)',bd:'light-dark(#F5E0A8,#594722)'},
+ {keys:['保險','稅','牌照稅','綜所稅'],icon:'🧾',bg:'light-dark(#EDF2F7,#1E2936)',fg:'light-dark(#334E68,#A3B9CE)',bd:'light-dark(#CBD5E0,#314254)'},
+ {keys:['投資','元大','etf','股票','股息'],icon:'📊',bg:'light-dark(#E6F5F0,#17322A)',fg:'light-dark(#1F7A5E,#82D6BC)',bd:'light-dark(#BCE6D8,#255043)'},
+ {keys:['零用錢','還款','轉帳給'],icon:'🤝',bg:'light-dark(#F1F3F2,#252B28)',fg:'light-dark(#5C6861,#B4C0B9)',bd:'light-dark(#DCE2DF,#3A433E)'}
+];
 function catTheme(t){
  if(t.type==='transfer')return {icon:'⇄',bg:'light-dark(#EEF2F6,#1F2A35)',fg:'light-dark(#3B526B,#9FB6CE)',bd:'light-dark(#D5DFE9,#324457)'};
  if(t.type==='cardpayment')return {icon:'💳',bg:'light-dark(#F2EEFC,#29213D)',fg:'light-dark(#5B3FA6,#B9A6EC)',bd:'light-dark(#D9CEF5,#423462)'};
  if(t.type==='receivable_collection')return {icon:'↩',bg:'light-dark(#E6F4EA,#1A3122)',fg:'light-dark(#1E6B43,#89D3AA)',bd:'light-dark(#B7E1C4,#2A4F36)'};
- return CAT_THEME[t.category]||{icon:iconFor(t.type),bg:'light-dark(#EEF3EF,#293830)',fg:'light-dark(#163B35,#DCEBE4)',bd:'transparent'};
+ const base=CAT_THEME[t.category]||{icon:iconFor(t.type),bg:'light-dark(#EEF3EF,#293830)',fg:'light-dark(#163B35,#DCEBE4)',bd:'transparent'};
+ const hay=`${t.subcategory||''} ${t.note||''}`.toLowerCase();
+ if(hay.trim()){
+  for(const rule of SUB_KEYWORDS){
+   if(rule.keys.some(k=>hay.includes(k.toLowerCase()))){
+    return {icon:rule.icon,bg:rule.bg,fg:rule.fg,bd:rule.bd};
+   }
+  }
+ }
+ return base;
 }
 function txnHTML(t){let label=t.type==='transfer'?`${accountName(t.fromId)} → ${accountName(t.toId)}`:t.type==='cardpayment'?`信用卡繳款｜${accountName(t.toId)}`:(t.category||typeLabel(t.type));if(t.subcategory)label+='／'+t.subcategory;let plus=t.type==='income'||t.type==='receivable_collection';let sign=plus?'+':t.type==='expense'?'−':'';const rc=t.type==='receivable_collection';const feeTxt=(t.fee||t.discount)?` · ${rc?'款項':'原價'} ${money(t.base)}${t.fee?(rc?' −手續費 ':' ＋手續費 ')+money(t.fee):''}${t.discount?' −折扣 '+money(t.discount):''}`:'';return `<div class="rowitem"><div class="dot" style="--cat-bg:${catTheme(t).bg};--cat-fg:${catTheme(t).fg};--cat-bd:${catTheme(t).bd}">${catTheme(t).icon}</div><div class="itemmain"><b>${esc(t.note||label)}</b><small>${esc(t.date||'')} · ${esc(label)}${t.accountId?' · '+esc(accountName(t.accountId)):''}${feeTxt}</small></div><div style="display:flex;flex-direction:column;align-items:flex-end;gap:5px"><div class="amount ${plus?'green':t.type==='expense'?'red':''}">${sign}${money(t.amount)}</div><button type="button" class="btn ghost small" style="padding:4px 7px;font-size:10px" onclick="event.stopPropagation();copyTxn('${t.id}')">複製</button></div></div>`}
 function updateDetailCategories(){
